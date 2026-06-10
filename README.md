@@ -55,9 +55,13 @@ Hedefim: Kullanıcı dostu, temiz kodlu Android uygulamalar geliştirmek. 🎯
 | Proje                                                                 | Açıklama                                              | Teknoloji            |
 
 | [🎬 Film Öneri Sistemi](https://github.com/esmadenizerboga/proje)    | Yapay zeka tabanlı içerik filtrelemeli öneri motoru   | Python, Scikit-learn |
+
 | [✅ ClassCheckk](https://github.com/esmadenizerboga/ClassCheckk)     | Django tabanlı çok kullanıcılı devam takip sistemi    | Python, Django |
+
 | [🎬 CineOne](https://github.com/esmadenizerboga/CineOne)             | Film sitesi frontend arayüzü                          | HTML, CSS, JavaScript |
+
 | [🎬 django-egitim](https://github.com/esmadenizerboga/django-egitim) | Django öğrenme sürecinde geliştirilen film sitesi     | Python, Django |
+
 | [💻 .NET Bootcamp](https://github.com/esmadenizerboga/.Net-Bootcamp) | .NET ve C# ile CRUD uygulamaları                      |C#, ASP.NET |
 
 ---
